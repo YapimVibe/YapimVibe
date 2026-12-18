@@ -12,9 +12,9 @@ Alaylı yazılımcıyım. Yapay zekâyla kendi ürünlerimi yapıyorum. Ne tuttu
 
 <table>
   <tr>
-    <td width="33%" align="center" valign="top"><a href="https://diyetup.com"><img src="./assets/yapim-vibe/diyetup.png" alt="DiyetUp: Diyetisyen ve danışan platformu." width="280"></a></td>
     <td width="33%" align="center" valign="top"><a href="https://myglowrate.com"><img src="./assets/yapim-vibe/myglowrate.png" alt="MyGlowRate: Kozmetik fiyat karşılaştırması." width="280"></a></td>
-    <td width="33%" align="center" valign="top"><a href="https://github.com/luxivint/Eringec"><img src="./assets/yapim-vibe/eringec.png" alt="Eringeç: Tekrarlanan işler için Python otomasyonu." width="280"></a></td>
+    <td width="33%" align="center" valign="top"><a href="https://github.com/luxivint/ai-manga-translator"><img src="./assets/yapim-vibe/ai-manga-translator.png" alt="AI Manga Translator: Konuşma balonlarını algılar, metni okur ve manga sayfalarını çevirir." width="280"></a></td>
+    <td width="33%" align="center" valign="top"><a href="https://diyetup.com"><img src="./assets/yapim-vibe/diyetup.png" alt="DiyetUp: Diyetisyen ve danışan platformu." width="280"></a></td>
   </tr>
 </table>
 
